@@ -1,6 +1,6 @@
 **To run on GPU:**
 
-Must have GPU set to GPU:0 in params.py and hourglass_tiny.py
+Must have gnu set to gpu:0 in params.py and hourglass_tiny.py
 
 Must have in hourglass_tiny.py:
 
