@@ -20,7 +20,7 @@ $ python train_launcher.py
 
 $ ssh \<username>@hex.otago.ac.nz
 
-$ ssh /<username/>@deepest
+$ ssh \<username>@deepest
 
 **To check processes:**
 
@@ -28,7 +28,7 @@ nvidia-smi
 
 **To kill:**
 
-Kill -9 /<PID/>
+Kill -9 \<PID>
 
 **To copy generated data over to GPU:**
 
