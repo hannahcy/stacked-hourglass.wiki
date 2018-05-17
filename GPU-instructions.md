@@ -18,7 +18,7 @@ $ python train_launcher.py
 
 **To run from laptop at home**
 
-$ ssh /<username/>@hex.otago.ac.nz
+$ ssh \<username>@hex.otago.ac.nz
 
 $ ssh /<username/>@deepest
 
