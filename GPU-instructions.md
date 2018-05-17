@@ -1,26 +1,35 @@
-To run on GPU:
+**To run on GPU:**
+
 Must have GPU set to GPU:0 in params.py and hourglass_tiny.py
 
 Must have in hourglass_tiny.py:
 
 import os
+
 os.environ["CUDA_DEVICE_ORDER"] = "PCI_BUS_ID"
+
 os.environ["CUDA_VISIBLE_DEVICES"] = "1"
 
 Then:
+
 $ source activate tensorflow
+
 $ python train_launcher.py
 
-To check processes:
+**To check processes:**
+
 nvidia-smi
 
-To kill:
+**To kill:**
+
 Kill -9 <PID>
 
-To copy generated data over to GPU:
+**To copy generated data over to GPU:**
+
 scp -r hannah@OUCS1379:~/…./data new_data
 
-To set up to work on GPU:
+**To set up to work on GPU:**
+
 (Download and install Anaconda)
 $ cd /tmp
 $ curl -O https://repo.continuum.io/archive/Anaconda3-5.0.1-Linux-x86_64.sh
